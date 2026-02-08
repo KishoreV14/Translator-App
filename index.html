@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Language Translation Tool</title>
+</head>
+<body>
+
+    <h2>Language Translation Tool</h2>
+
+    <form method="POST">
+        <textarea name="text" rows="4" cols="50" placeholder="Enter text"></textarea><br><br>
+
+        Source:
+        <select name="source">
+            <option value="en">English</option>
+            <option value="ta">Tamil</option>
+        </select>
+
+        Target:
+        <select name="target">
+            <option value="ta">Tamil</option>
+            <option value="en">English</option>
+        </select><br><br>
+
+        <button type="submit">Translate</button>
+    </form>
+
+    <h3>Translated Text</h3>
+    <textarea rows="4" cols="50">{{ translated_text }}</textarea>
+
+</body>
+</html>
