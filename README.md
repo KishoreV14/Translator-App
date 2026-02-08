@@ -1,0 +1,1 @@
+The Translator App is a simple application that translates text from one language to another using Natural Language Processing techniques. It provides quick and accurate translations through an easy-to-use interface.
